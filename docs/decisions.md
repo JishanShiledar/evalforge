@@ -44,3 +44,7 @@ The free Gemini tier has rate limits, and the first live test saw one short fail
 ## 9. Results page on GitHub Pages (29 Nov 2026)
 
 `HtmlReportWriter` builds a plain HTML page (no JavaScript) from the same scores as the Markdown report. The `pages.yml` workflow rebuilds it from the recordings on every push and publishes it with GitHub Pages. Anyone can see the results without cloning the repo or reading CI logs.
+
+## 10. Weekly live evaluation (29 Nov 2026)
+
+CI replays answers recorded on one day, so it cannot see the provider changing the model. `live-eval.yml` runs the evaluation against the live API every Monday at 09:00 IST (and on demand). If the AI got worse, the gate fails and GitHub sends an email. It costs 38 free-tier AI calls and one test account a week.

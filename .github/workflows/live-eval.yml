@@ -1,0 +1,30 @@
+# Weekly check against the live NoteMind API (real Gemini answers).
+# Normal CI replays answers recorded on one day; this run notices if the real AI got worse since then.
+# Creates its own test account on the live site and pays with the test card; no secrets needed.
+name: Live evaluation
+
+on:
+  schedule:
+    - cron: "30 3 * * 1" # every Monday, 03:30 UTC = 09:00 IST
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+
+jobs:
+  evaluate:
+    name: Evaluation (live)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+
+      - name: Run evaluation against the live API
+        run: mvn -B test -Deval.mode=live
+
+      - name: Add report to the run summary
+        if: always()
+        run: |
+          if [ -f target/eval-report.md ]; then cat target/eval-report.md >> "$GITHUB_STEP_SUMMARY"; fi

@@ -65,7 +65,7 @@ flowchart LR
 | Mode | Command | Calls the AI? | Used for |
 |---|---|---|---|
 | `replay` | `mvn test` | No, WireMock serves `src/test/resources/recordings/` | CI on every push, offline runs |
-| `live` | `mvn test -Deval.mode=live` | Yes, via the NoteMind API | Checking the current model and prompts |
+| `live` | `mvn test -Deval.mode=live` | Yes, via the NoteMind API | Checking the current model and prompts; runs automatically every Monday ([Live evaluation](https://github.com/JishanShiledar/evalforge/actions/workflows/live-eval.yml)) |
 | `record` | `mvn test -Deval.mode=record` | Yes, and saves every answer | Refreshing the recordings after a prompt or dataset change |
 
 Live and record modes create a fresh test account on NoteMind and pay with the test card (Pro plan, no daily limit). No API key is needed: the key stays inside NoteMind.
