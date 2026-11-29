@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NoteMind POST /api/runs success response",
+  "type": "object",
+  "required": ["runId", "actionItems", "chargedAs", "creditsUsed", "creditsLeft"],
+  "properties": {
+    "runId": { "type": "string", "minLength": 1 },
+    "chargedAs": { "enum": ["FREE", "CREDITS"] },
+    "creditsUsed": { "type": "integer", "minimum": 0 },
+    "creditsLeft": { "type": "integer", "minimum": 0 },
+    "freeRunsLeft": { "type": ["integer", "null"] },
+    "actionItems": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "required": ["task", "owner", "dueDate"],
+        "additionalProperties": false,
+        "properties": {
+          "task": { "type": "string", "minLength": 1 },
+          "owner": { "type": ["string", "null"] },
+          "dueDate": {
+            "anyOf": [
+              { "type": "null" },
+              { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
