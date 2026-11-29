@@ -40,3 +40,7 @@ Live and record runs sign up a new account and pay with NoteMind's test card. Pr
 ## 8. Pauses and retries in live runs (29 Nov 2026)
 
 The free Gemini tier has rate limits, and the first live test saw one short failure on Google's side. Live runs pause 4 s between calls and retry a failed run twice after 10 s. Replay runs do neither.
+
+## 9. Results page on GitHub Pages (29 Nov 2026)
+
+`HtmlReportWriter` builds a plain HTML page (no JavaScript) from the same scores as the Markdown report. The `pages.yml` workflow rebuilds it from the recordings on every push and publishes it with GitHub Pages. Anyone can see the results without cloning the repo or reading CI logs.

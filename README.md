@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/JishanShiledar/evalforge/actions/workflows/ci.yml/badge.svg)](https://github.com/JishanShiledar/evalforge/actions/workflows/ci.yml)
 
+**Results page:** [jishanshiledar.github.io/evalforge](https://jishanshiledar.github.io/evalforge/) (rebuilt on every push)
+
 > AI output changes on every run, so exact-match assertions do not work. EvalForge tests an LLM feature with a golden dataset, accuracy thresholds, prompt-injection and consistency checks.
 
 **Feature under test:** the action-item extraction of [NoteMind](https://bugseed.vercel.app) (from my [BugSeed](https://github.com/JishanShiledar/bugseed) project). You send meeting notes to `POST /api/runs`, and Google Gemini returns action items (task, owner, due date). The prompt is chosen with the header `X-Prompt-Version` (`v1` or `v2`).
@@ -25,7 +27,9 @@
 
 v1 was NoteMind's default prompt at the time. Based on this evaluation, the default was switched to v2 ([BugSeed decision D12](https://github.com/JishanShiledar/bugseed/blob/main/documentation/decisions.md)). v1 is kept here as a baseline.
 
-The full report of every run is on the [CI page](https://github.com/JishanShiledar/evalforge/actions/workflows/ci.yml): open a run and read its summary.
+[![Results page](docs/images/results-page.png)](https://jishanshiledar.github.io/evalforge/)
+
+Every case and every problem is on the [results page](https://jishanshiledar.github.io/evalforge/). The Markdown version of each run is in the [CI run summary](https://github.com/JishanShiledar/evalforge/actions/workflows/ci.yml).
 
 ## How it works
 
@@ -86,6 +90,7 @@ The summary is written to `target/eval-report.md`. All settings, including the t
 | `.../client/` | NoteMind API client (REST Assured) |
 | `.../scoring/` | Matching and metrics (`Scorer`, `DueDateRule`, `VersionScore`) |
 | `.../replay/` | Recording store and WireMock replay server |
+| `.../report/` | Markdown report and the HTML results page |
 | `.../tests/` | TestNG checks |
 | `src/test/resources/dataset/` | Golden dataset |
 | `src/test/resources/recordings/` | Recorded API answers, one file per call |
