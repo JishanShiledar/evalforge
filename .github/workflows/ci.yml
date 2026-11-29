@@ -1,0 +1,44 @@
+# Every push and pull request: the full evaluation on the recorded answers.
+# Replay mode serves the recordings through WireMock, so this job never calls the real AI:
+# it is free, fast and gives the same result every time.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  evaluate:
+    name: Evaluation (replay)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+
+      - name: Run evaluation
+        run: mvn -B test
+
+      - name: Add report to the run summary
+        if: always()
+        run: |
+          if [ -f target/eval-report.md ]; then cat target/eval-report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Build Allure report
+        if: always()
+        run: mvn -B allure:report
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: eval-reports
+          path: |
+            target/eval-report.md
+            target/site/allure-maven-plugin
+          retention-days: 14
