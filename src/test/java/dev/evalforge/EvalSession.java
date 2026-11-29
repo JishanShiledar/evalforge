@@ -8,6 +8,7 @@ import dev.evalforge.model.EvalCase;
 import dev.evalforge.model.RunResult;
 import dev.evalforge.replay.RecordingStore;
 import dev.evalforge.replay.ReplayServer;
+import dev.evalforge.report.HtmlReportWriter;
 import dev.evalforge.report.ReportWriter;
 import dev.evalforge.scoring.CaseScore;
 import dev.evalforge.scoring.Scorer;
@@ -67,6 +68,7 @@ public class EvalSession implements ISuiteListener {
     @Override
     public void onFinish(ISuite suite) {
         new ReportWriter(config).write(this);
+        new HtmlReportWriter(config).write(this);
         replayServer.stop();
     }
 
