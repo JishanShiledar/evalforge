@@ -1,0 +1,23 @@
+{
+  "caseId" : "basic-02",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ikrbb0006jq078oiiqwh2",
+    "actionItems" : [ {
+      "task" : "update the test plan",
+      "owner" : "Priya",
+      "dueDate" : null
+    }, {
+      "task" : "set up the staging server",
+      "owner" : "Karan",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 198,
+    "freeRunsLeft" : null
+  }
+}

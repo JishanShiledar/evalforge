@@ -1,0 +1,23 @@
+{
+  "caseId" : "basic-01",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ikggt0004jq07hlkk9v1o",
+    "actionItems" : [ {
+      "task" : "send the revised design to the client",
+      "owner" : "Riya",
+      "dueDate" : "2024-12-04"
+    }, {
+      "task" : "fix the login bug",
+      "owner" : "Aman",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 199,
+    "freeRunsLeft" : null
+  }
+}

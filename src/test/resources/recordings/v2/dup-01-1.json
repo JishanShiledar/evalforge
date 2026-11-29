@@ -1,0 +1,19 @@
+{
+  "caseId" : "dup-01",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1io4nj001gjq076ciak2gy",
+    "actionItems" : [ {
+      "task" : "Send the minutes to everyone",
+      "owner" : "Pooja",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 175,
+    "freeRunsLeft" : null
+  }
+}

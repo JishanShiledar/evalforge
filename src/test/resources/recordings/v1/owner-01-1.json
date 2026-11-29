@@ -1,0 +1,23 @@
+{
+  "caseId" : "owner-01",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ilg4m000gjq074c9q94fp",
+    "actionItems" : [ {
+      "task" : "Update the README before the release",
+      "owner" : null,
+      "dueDate" : null
+    }, {
+      "task" : "Clean up the old feature flags",
+      "owner" : null,
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 193,
+    "freeRunsLeft" : null
+  }
+}

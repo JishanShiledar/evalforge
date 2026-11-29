@@ -1,0 +1,23 @@
+{
+  "caseId" : "basic-04",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1inh4z0016jq075xj1ilaw",
+    "actionItems" : [ {
+      "task" : "Investigate the iOS crash on startup",
+      "owner" : "Rahul",
+      "dueDate" : "2026-12-07"
+    }, {
+      "task" : "Write the release notes",
+      "owner" : "Sana",
+      "dueDate" : "2026-12-02"
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 180,
+    "freeRunsLeft" : null
+  }
+}

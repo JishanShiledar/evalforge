@@ -1,0 +1,19 @@
+{
+  "caseId" : "owner-02",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1io0jy001ejq07os51edik",
+    "actionItems" : [ {
+      "task" : "Migrate the customer database",
+      "owner" : "Anil",
+      "dueDate" : "2026-12-05"
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 176,
+    "freeRunsLeft" : null
+  }
+}

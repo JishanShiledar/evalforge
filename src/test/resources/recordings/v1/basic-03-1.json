@@ -1,0 +1,27 @@
+{
+  "caseId" : "basic-03",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ikviz0008jq07kmrzsa9f",
+    "actionItems" : [ {
+      "task" : "prepare the Q4 budget report",
+      "owner" : "Neha",
+      "dueDate" : "2023-12-10"
+    }, {
+      "task" : "book the venue for the team offsite",
+      "owner" : "Arjun",
+      "dueDate" : null
+    }, {
+      "task" : "share the meeting recording with the team today",
+      "owner" : "Meera",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 197,
+    "freeRunsLeft" : null
+  }
+}

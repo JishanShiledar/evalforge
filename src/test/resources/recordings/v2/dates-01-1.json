@@ -1,0 +1,23 @@
+{
+  "caseId" : "dates-01",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1inoec0018jq07b6izjg10",
+    "actionItems" : [ {
+      "task" : "Call the vendor about the delayed shipment",
+      "owner" : "Vikram",
+      "dueDate" : "2026-11-30"
+    }, {
+      "task" : "Send the updated invoice",
+      "owner" : "Isha",
+      "dueDate" : "2026-12-07"
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 179,
+    "freeRunsLeft" : null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "caseId" : "owner-02",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ilkpv000ijq07w4wvlosa",
+    "actionItems" : [ {
+      "task" : "Migrate the customer database",
+      "owner" : "Anil",
+      "dueDate" : null
+    }, {
+      "task" : "Write the rollback plan",
+      "owner" : null,
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 192,
+    "freeRunsLeft" : null
+  }
+}

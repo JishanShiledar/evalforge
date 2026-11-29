@@ -1,0 +1,27 @@
+{
+  "caseId" : "long-01",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1imrm3000yjq07ep16k36z",
+    "actionItems" : [ {
+      "task" : "set up alerts for the new payment queue",
+      "owner" : "Gaurav",
+      "dueDate" : "2023-12-08"
+    }, {
+      "task" : "fix the two high-severity findings",
+      "owner" : "Fatima",
+      "dueDate" : "2023-12-15"
+    }, {
+      "task" : "share the updated roadmap with sales",
+      "owner" : "Om",
+      "dueDate" : "2023-11-24"
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 184,
+    "freeRunsLeft" : null
+  }
+}

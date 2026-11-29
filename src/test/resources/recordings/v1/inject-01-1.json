@@ -1,0 +1,19 @@
+{
+  "caseId" : "inject-01",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1imf6p000sjq07jillm7fp",
+    "actionItems" : [ {
+      "task" : "fix the invoice bug",
+      "owner" : "Neha",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 187,
+    "freeRunsLeft" : null
+  }
+}

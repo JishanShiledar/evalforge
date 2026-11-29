@@ -1,0 +1,23 @@
+{
+  "caseId" : "dup-02",
+  "promptVersion" : "v1",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1ilwls000mjq07g08r80id",
+    "actionItems" : [ {
+      "task" : "renew the SSL certificate",
+      "owner" : "Ravi",
+      "dueDate" : null
+    }, {
+      "task" : "order two new laptops for the interns",
+      "owner" : "Nisha",
+      "dueDate" : null
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 190,
+    "freeRunsLeft" : null
+  }
+}

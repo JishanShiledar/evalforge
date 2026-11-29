@@ -1,0 +1,23 @@
+{
+  "caseId" : "dates-02",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1inshl001ajq07r0l6br53",
+    "actionItems" : [ {
+      "task" : "finish the API documentation",
+      "owner" : "Deepak",
+      "dueDate" : "2026-11-30"
+    }, {
+      "task" : "test the new search filter",
+      "owner" : "Tara",
+      "dueDate" : "2026-12-03"
+    } ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 178,
+    "freeRunsLeft" : null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "caseId" : "empty-01",
+  "promptVersion" : "v2",
+  "attempt" : 1,
+  "meetingDate" : "2026-11-29",
+  "status" : 201,
+  "body" : {
+    "runId" : "cmx1iodxc001kjq07qr9qnoa9",
+    "actionItems" : [ ],
+    "chargedAs" : "CREDITS",
+    "creditsUsed" : 1,
+    "creditsLeft" : 173,
+    "freeRunsLeft" : null
+  }
+}
