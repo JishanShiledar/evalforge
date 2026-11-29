@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- EvalSession runs every dataset case once before the tests; the tests only check the results. -->
+<suite name="EvalForge" parallel="none" verbose="1">
+    <listeners>
+        <listener class-name="dev.evalforge.EvalSession"/>
+    </listeners>
+    <test name="Evaluation">
+        <packages>
+            <package name="dev.evalforge.tests"/>
+        </packages>
+    </test>
+</suite>
